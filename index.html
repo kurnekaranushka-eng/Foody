@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foody-Organic Food Website</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="images/jpg" href="Images/foody.jpg">
+
+</head>
+
+<body>
+
+  <nav id="mainNavbar" class="navbar navbar-expand-lg main-nav sticky-top">
+    <div class="container">
+
+
+      <a class="navbar-brand d-flex align-items-center" href="index.html#home">
+        <span class="logo">
+          <span class="logo-green">F</span>
+          <span class="logo-orange">oo</span>
+          <span class="logo-green">dy</span>
+        </span>
+      </a>
+
+
+      <button class="navbar-toggler shadow-none border-0" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+
+          <li class="nav-item"><a class="nav-link active" href="index.html#home">Home</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+
+
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="pagesDropdown" role="button" data-bs-toggle="dropdown">
+              Pages
+            </a>
+            <ul class="dropdown-menu shadow-sm">
+              <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+              <li><a class="dropdown-item" href="features.html">Our Features</a></li>
+              <li><a class="dropdown-item" href="testimonial.html">Testimonial</a></li>
+            </ul>
+          </li>
+
+
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+
+
+        <div class="d-flex align-items-center gap-3">
+          <div class="nav-icon"><i class="bi bi-search"></i></div>
+          <div class="nav-icon"><i class="bi bi-person"></i></div>
+          <div class="nav-icon"><i class="bi bi-bag"></i></div>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+<!-- HERO SECTION -->
+
+<section id="home" class="hero-section">
+
+  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+    <div class="carousel-inner">
+
+
+      <div class="carousel-item active" style="background-image: url('Images/carousel-2.jpg');">
+        <div class="hero-overlay">
+
+          <div class="hero-content">
+            <h1 class="hero-title">Natural Food Is<br>Always Healthy</h1>
+            <p class="hero-sub">Organic food is good for health — fresh, natural and eco friendly.</p>
+
+            <div class="mt-4">
+              <a class="btn btn-success btn-lg rounded-pill me-3">Products</a>
+              <a class="btn btn-outline-danger btn-lg rounded-pill">Services</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+      <div class="carousel-item" style="background-image: url('Images/carousel-1.jpg');">
+        <div class="hero-overlay">
+
+          <div class="hero-content">
+            <h1 class="hero-title">Eat Fresh &<br>Organic Vegetables</h1>
+            <p class="hero-sub">Daily fresh vegetables from organic farms — healthy and tasty.</p>
+
+            <div class="mt-4">
+              <a class="btn btn-success btn-lg rounded-pill me-3">Products</a>
+              <a class="btn btn-outline-danger btn-lg rounded-pill">Services</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+
+</section>
+
+
+<!-- ORGANIC FRUITS & VEGETABLES SECTION -->
+<section id="about" class="organic-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+
+
+      <div class="col-lg-6 mb-4 mb-lg-0 position-relative">
+        <div class="pattern-bg"></div>
+
+
+        <img src="Images/about.jpg" class="img-fluid rounded shadow organic-img" alt="">
+      </div>
+
+
+      <div class="col-lg-6">
+        <h1 class="fw-bold display-5 mb-3">
+          Best Organic Fruits <br> And Vegetables
+        </h1>
+
+
+        Discover the goodness of fresh, organically grown fruits and vegetables picked at their peak. Free from
+        chemicals and full of natural flavor,
+        our produce brings you the pure, healthy goodness your body deserves. Eat clean, live fresh, and enjoy nature’s
+        best every day.
+        </p>
+
+        <ul class="list-unstyled mb-4">
+          <li class="d-flex mb-2">
+            <i class="bi bi-check-circle-fill text-success me-2"></i>
+            Fresh From Nature, Straight to You
+          </li>
+
+          <li class="d-flex mb-2">
+            <i class="bi bi-check-circle-fill text-success me-2"></i>
+            Pure Organic Fruits & Vegetables, Grown With Care
+          </li>
+
+          <li class="d-flex">
+            <i class="bi bi-check-circle-fill text-success me-2"></i>
+            Healthy Choices Begin With Truly Natural Produce
+          </li>
+        </ul>
+
+
+        <a class="btn btn-success btn-lg px-5 rounded-pill">
+          Read More
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- FEATURES SECTION -->
+
+<section id="features" class="features-section py-5">
+  <div class="container text-center mb-5">
+    <h2 class="section-title">Our Features</h2>
+    <p class="section-subtitle">
+      Where natural flavor meets trusted organic quality.
+    </p>
+  </div>
+
+  <div class="container">
+    <div class="row g-4 justify-content-center">
+
+
+      <div class="col-lg-4 col-md-6">
+        <div class="feature-card text-center p-4">
+          <img src="Images/icon-1.png" class="feature-img" alt="">
+          <h4 class="mt-3 mb-3 fw-bold">Natural Process</h4>
+          <p>Grown through a clean, natural process that relies only on pure soil, sunlight, and water.</p>
+          <a href="#" class="btn btn-outline-success rounded-pill px-4 py-2 fw-semibold mt-3">Read More</a>
+        </div>
+      </div>
+
+
+      <div class="col-lg-4 col-md-6">
+        <div class="feature-card text-center p-4">
+          <img src="Images/icon-2.png" class="feature-img" alt="">
+          <h4 class="mt-3 mb-3 fw-bold">Organic Products</h4>
+          <p>Certified organic produce, free from chemicals and full of natural flavor.</p>
+          <a href="#" class="btn btn-outline-success rounded-pill px-4 py-2 fw-semibold mt-3">Read More</a>
+        </div>
+      </div>
+
+
+      <div class="col-lg-4 col-md-6">
+        <div class="feature-card text-center p-4">
+          <img src="Images/icon-3.png" class="feature-img" alt="">
+          <h4 class="mt-3 mb-3 fw-bold">Biologically Safe</h4>
+          <p>Farmed with safe, toxin-free methods to keep every bite clean and healthy.</p>
+          <a href="#" class="btn btn-outline-success rounded-pill px-4 py-2 fw-semibold mt-3">Read More</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- PRODUCTS SECTION -->
+<section id="products" class="py-5">
+  <div class="container">
+
+
+    <div class="row align-items-center mb-4">
+      <div class="col-md-8">
+        <h2 class="fw-bold">Our Products</h2>
+        <p class="text-muted" style="max-width: 500px;">Handpicked organic goods for everyday freshness.</p>
+      </div>
+
+      <div class="col-md-4 text-md-end mt-3 mt-md-0">
+        <button class="btn btn-success px-4 me-2">Vegetable</button>
+        <button class="btn btn-outline-success px-4 me-2">Fruits</button>
+        <button class="btn btn-outline-success px-4">Fresh</button>
+      </div>
+    </div>
+
+
+
+    <div class="row g-4">
+
+
+      <div class="col-md-3 product-item vegetable fresh">
+        <div class="product-card p-3 bg-white shadow-sm rounded-3">
+          <div class="badge bg-warning text-dark mb-3">New</div>
+          <img src="Images/product-1.jpg" class="img-fluid mb-3" alt="">
+          <h5 class="fw-semibold text-center">Fresh Tomato</h5>
+          <p class="text-center mb-2">
+            <span class="text-success fw-bold">$19.00</span>
+            <span class="text-muted text-decoration-line-through ms-2">$29.00</span>
+          </p>
+          <div class="d-flex border-top pt-2">
+            <button class="btn btn-link text-success flex-fill"><i class="bi bi-eye me-1"></i>View detail</button>
+            <button class="btn btn-link text-success flex-fill border-start"><i class="bi bi-bag-plus me-1"></i>Add to
+              cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 product-item fruit fresh">
+        <div class="product-card p-3 bg-white shadow-sm rounded-3">
+          <div class="badge bg-warning text-dark mb-3">New</div>
+          <img src="Images/product-2.jpg" class="img-fluid mb-3" alt="">
+          <h5 class="fw-semibold text-center">Fresh Pineapple</h5>
+          <p class="text-center mb-2">
+            <span class="text-success fw-bold">$17.00</span>
+            <span class="text-muted text-decoration-line-through ms-2">$27.00</span>
+          </p>
+          <div class="d-flex border-top pt-2">
+            <button class="btn btn-link text-success flex-fill"><i class="bi bi-eye me-1"></i>View detail</button>
+            <button class="btn btn-link text-success flex-fill border-start"><i class="bi bi-bag-plus me-1"></i>Add to
+              cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 product-item vegetable">
+        <div class="product-card p-3 bg-white shadow-sm rounded-3">
+          <div class="badge bg-warning text-dark mb-3">New</div>
+          <img src="Images/product-3.jpg" class="img-fluid mb-3" alt="">
+          <h5 class="fw-semibold text-center">Fresh Veggies</h5>
+          <p class="text-center mb-2">
+            <span class="text-success fw-bold">$20.00</span>
+            <span class="text-muted text-decoration-line-through ms-2">$30.00</span>
+          </p>
+          <div class="d-flex border-top pt-2">
+            <button class="btn btn-link text-success flex-fill"><i class="bi bi-eye me-1"></i>View detail</button>
+            <button class="btn btn-link text-success flex-fill border-start"><i class="bi bi-bag-plus me-1"></i>Add to
+              cart</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-3 product-item fruit">
+        <div class="product-card p-3 bg-white shadow-sm rounded-3">
+          <div class="badge bg-warning text-dark mb-3">New</div>
+          <img src="Images/product-4.jpg" class="img-fluid mb-3" alt="">
+          <h5 class="fw-semibold text-center">Fresh Strawberry</h5>
+          <p class="text-center mb-2">
+            <span class="text-success fw-bold">$16.00</span>
+            <span class="text-muted text-decoration-line-through ms-2">$26.00</span>
+          </p>
+          <div class="d-flex border-top pt-2">
+            <button class="btn btn-link text-success flex-fill"><i class="bi bi-eye me-1"></i>View detail</button>
+            <button class="btn btn-link text-success flex-fill border-start"><i class="bi bi-bag-plus me-1"></i>Add to
+              cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+
+    <div class="row g-4 mt-1">
+
+      <div class="col-md-3 product-item vegetable fresh">
+        <div class="product-card p-3 bg-white shadow-sm rounded-3">
+          <div class="badge bg-warning text-dark mb-3">New</div>
+          <img src="Images/product-5.jpg" class="img-fluid mb-3" alt="">
+          <h5 class="fw-semibold text-center">Fresh Cucumbers</h5>
+          <p class="text-center mb-2">
+            <span class="text-success fw-bold">$19.00</span>
+            <span class="text-muted text-decoration-line-through ms-2">$29.00</span>
+          </p>
+          <div class="d-flex border-top pt-2">
+            <button class="btn btn-link text-success flex-fill"><i class="bi bi-eye me-1"></i>View detail</button>
+            <button class="btn btn-link text-success flex-fill border-start"><i class="bi bi-bag-plus me-1"></i>Add to
+              cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 product-item fruit fresh">
+        <div class="product-card p-3 bg-white shadow-sm rounded-3">
+          <div class="badge bg-warning text-dark mb-3">New</div>
+          <img src="Images/product-6.jpg" class="img-fluid mb-3" alt="">
+          <h5 class="fw-semibold text-center">Organic Tomato</h5>
+          <p class="text-center mb-2">
+            <span class="text-success fw-bold">$15.00</span>
+            <span class="text-muted text-decoration-line-through ms-2">$20.00</span>
+          </p>
+          <div class="d-flex border-top pt-2">
+            <button class="btn btn-link text-success flex-fill"><i class="bi bi-eye me-1"></i>View detail</button>
+            <button class="btn btn-link text-success flex-fill border-start"><i class="bi bi-bag-plus me-1"></i>Add to
+              cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 product-item vegetable">
+        <div class="product-card p-3 bg-white shadow-sm rounded-3">
+          <div class="badge bg-warning text-dark mb-3">New</div>
+          <img src="Images/product-7.jpg" class="img-fluid mb-3" alt="">
+          <h5 class="fw-semibold text-center">Fresh Potatoes</h5>
+          <p class="text-center mb-2">
+            <span class="text-success fw-bold">$18.00</span>
+            <span class="text-muted text-decoration-line-through ms-2">$26.00</span>
+          </p>
+          <div class="d-flex border-top pt-2">
+            <button class="btn btn-link text-success flex-fill"><i class="bi bi-eye me-1"></i>View detail</button>
+            <button class="btn btn-link text-success flex-fill border-start"><i class="bi bi-bag-plus me-1"></i>Add to
+              cart</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-3 product-item fruit">
+        <div class="product-card p-3 bg-white shadow-sm rounded-3">
+          <div class="badge bg-warning text-dark mb-3">New</div>
+          <img src="Images/product-8.jpg" class="img-fluid mb-3" alt="">
+          <h5 class="fw-semibold text-center">Fresh Strawberry</h5>
+          <p class="text-center mb-2">
+            <span class="text-success fw-bold">$15.00</span>
+            <span class="text-muted text-decoration-line-through ms-2">$25.00</span>
+          </p>
+          <div class="d-flex border-top pt-2">
+            <button class="btn btn-link text-success flex-fill"><i class="bi bi-eye me-1"></i>View detail</button>
+            <button class="btn btn-link text-success flex-fill border-start"><i class="bi bi-bag-plus me-1"></i>Add to
+              cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-5">
+      <button class="btn btn-success px-5 py-3 rounded-pill fw-bold">Browse More Products</button>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- =====VISIT SECTION ======== -->
+<section class="visit-section-full">
+  <div class="container-fluid p-0">
+    <div class="row align-items-center w-100 m-0 py-5 px-4 px-md-5 text-white">
+
+      <div class="col-lg-8">
+        <h2 class="visit-title">Visit Our Firm</h2>
+        <p class="visit-text">
+          Experience the heart of our organic journey by visiting our farm.
+          Walk through fresh fields, explore natural growing methods, and
+          see how we nurture every product with care. Discover the true
+          meaning of farm-fresh goodness, right from the source.
+        </p>
+      </div>
+
+      <div class="col-lg-4 text-lg-end text-center mt-4 mt-lg-0">
+        <a href="#" class="btn visit-btn">Visit Now</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- CUSTOMER REVIEW SECTION -->
+<section id="reviews" class="review-section py-5">
+  <div class="container text-center">
+
+    <!-- Title -->
+    <h2 class="review-title">Customer Review</h2>
+    <p class="review-subtitle">Hear From Our Buyers</p>
+
+    <div class="row justify-content-center mt-5">
+
+      <!-- Review 1 -->
+      <div class="col-md-4 mb-4">
+        <div class="review-card">
+          <div class="quote-icon">❝</div>
+          <p>
+            The quality of the produce is outstanding! Everything tastes so
+            fresh and natural. I can truly feel the difference in every bite.
+          </p>
+
+          <div class="d-flex align-items-center mt-4">
+            <img src="Images/testimonial-1.jpg" class="review-img" alt="">
+            <div class="ms-3 text-start">
+              <h6 class="fw-bold mb-0">Priya</h6>
+              <small>Lawyer</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 2 (Active) -->
+      <div class="col-md-4 mb-4">
+        <div class="review-card active-card">
+          <div class="quote-icon active-quote">❝</div>
+          <p>
+            Fast delivery and beautifully packed. The fruits and vegetables
+            were incredibly fresh—just like buying directly from a farm.
+          </p>
+
+          <div class="d-flex align-items-center mt-4">
+            <img src="Images/testimonial-2.jpg" class="review-img" alt="">
+            <div class="ms-3 text-start text-white">
+              <h6 class="fw-bold mb-0">Jack</h6>
+              <small>Musician</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="col-md-4 mb-4">
+        <div class="review-card">
+          <div class="quote-icon">❝</div>
+          <p>
+            I love their organic options! Clean, chemical-free, and full of
+            flavor. This has become my go-to place for healthy groceries.
+          </p>
+
+          <div class="d-flex align-items-center mt-4">
+            <img src="Images/testimonial-3.jpg" class="review-img" alt="">
+            <div class="ms-3 text-start">
+              <h6 class="fw-bold mb-0">Mark</h6>
+              <small>Doctor</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+
+    <div class="review-arrows mt-4">
+      <button class="arrow-btn"><i class="bi bi-chevron-left"></i></button>
+      <button class="arrow-btn active-arrow"><i class="bi bi-chevron-right"></i></button>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- LATEST BLOG SECTION-->
+<section id="blog" class="py-5">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="blog-title">Latest Blog</h2>
+      <p class="blog-subtitle">
+        Tempor ut dolore lorem kasd vero ipsum sit eirmod sit. Ipsum diam justo.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+
+      <div class="col-lg-4 col-md-6">
+        <div class="blog-card">
+          <img src="Images/blog-1.jpg" class="blog-img" alt="">
+          <div class="blog-body">
+            <h5 class="blog-heading">
+              How to cultivate organic fruits and vegetables on your farm
+            </h5>
+            <div class="blog-meta">
+              <span><i class="bi bi-person-fill"></i> By Team Foody</span>
+              <span><i class="bi bi-calendar-event"></i> 01 Nov, 2025</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="blog-card">
+          <img src="Images/blog-2.jpg" class="blog-img" alt="">
+          <div class="blog-body">
+            <h5 class="blog-heading">
+              Why Farm-Fresh Produce Makes All the Difference
+            </h5>
+            <div class="blog-meta">
+              <span><i class="bi bi-person-fill"></i> By Team Foody</span>
+              <span><i class="bi bi-calendar-event"></i> 01 Jan, 2025</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-lg-4 col-md-6">
+        <div class="blog-card">
+          <img src="Images/blog-3.jpg" class="blog-img" alt="">
+          <div class="blog-body">
+            <h5 class="blog-heading">
+              A Beginner’s Guide to Growing Organic Produce at Home
+            </h5>
+            <div class="blog-meta">
+              <span><i class="bi bi-person-fill"></i> By Team Foody</span>
+              <span><i class="bi bi-calendar-event"></i> 01 Feb, 2024</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ==================== FOOTER SECTION ==================== -->
+<footer class="foody-footer-wrapper mt-5">
+  <div class="container py-5">
+
+    <div class="row g-5">
+
+
+      <div class="col-lg-3 col-md-6">
+        <h2 class="footer-logo">
+          <span class="f-green">F</span><span class="oo-orange">oo</span><span class="dy-green">dy</span>
+        </h2>
+        <p class="footer-desc">
+          Foody brings you the freshest organic produce straight from trusted farms. 
+          We believe in healthy living, sustainable farming, and delivering quality you can trust. 
+          Eat organic, live better.
+        </p>
+        <div class="footer-social d-flex gap-3 mt-3">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+
+      <div class="col-lg-3 col-md-6">
+        <h4 class="footer-title">Address</h4>
+        <p><i class="fa fa-map-marker-alt me-2"></i>123 Street, New York, USA</p>
+        <p><i class="fa fa-phone-alt me-2"></i>+012 345 67890</p>
+        <p><i class="fa fa-envelope me-2"></i>info@example.com</p>
+      </div>
+
+
+      <div class="col-lg-3 col-md-6">
+        <h4 class="footer-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#"><i class="fa fa-angle-right"></i> About Us</a></li>
+          <li><a href="#"><i class="fa fa-angle-right"></i> Contact Us</a></li>
+          <li><a href="#"><i class="fa fa-angle-right"></i> Our Services</a></li>
+          <li><a href="#"><i class="fa fa-angle-right"></i> Terms & Condition</a></li>
+          <li><a href="#"><i class="fa fa-angle-right"></i> Support</a></li>
+        </ul>
+      </div>
+
+
+      <div class="col-lg-3 col-md-6">
+        <h4 class="footer-title">Newsletter</h4>
+        <p class="footer-desc">Join our newsletter—stay fresh, stay organic.</p>
+        <div class="newsletter-box d-flex">
+          <input type="email" class="form-control newsletter-input" placeholder="Your email">
+          <button class="btn btn-success newsletter-btn">SignUp</button>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="footer-line">
+
+    <div class="footer-bottom d-flex justify-content-between align-items-center flex-wrap pt-3">
+      <p class="mb-0 copyright">
+        © <strong>Your Site Name</strong>, All Right Reserved.
+      </p>
+      <div class="designer text-end">
+        <p class="mb-0">Designed By <a href="#">HTML Codex</a></p>
+        <p class="mb-0">Distributed By <a href="#">ThemeWagon</a></p>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
